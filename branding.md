@@ -49,7 +49,7 @@ Loop na afloop je uitvoer langs deze bron en meld wat je hebt nagekeken.
 | Hoofdletters | de twee lijsten bij Hoofdlettergebruik en de controle van lettertype én hoofdlettergebruik bij elke geëxporteerde illustratie en infographic |
 | Logo | de kleurversie die bij de achtergrond hoort, en de naam die type D bij dit merk draagt |
 | Schrijfstijl | de taal van het merk, de juiste aanspreekvorm, actieve vorm, geen naamwoordstijl |
-| Knoppen en velden | de tabel Kleur per onderdeel, contrast minstens 4,5 ook onder de muis, radius 6 px voor knoppen, formuliervelden, kaarten en vlakken, de tweede call-to-action als tekstlink met pijl |
+| Knoppen en velden | de tabel Kleur per onderdeel, contrast minstens 4,5 ook onder de muis, radius 6 px voor knoppen, formuliervelden, kaarten en vlakken, de vier soorten: primaire knop, secundaire knop, primaire link en gewone link, en hooguit twee acties per call-to-action |
 | Merkwaarden | de controlevragen van Robuust, Eenvoudig en Aansprekend |
 | Pagina-opbouw | kern bovenaan, een actie als slot, navigatie in beeld, en de regels voor uitklappen, tooltip en klikbare kaart |
 
@@ -129,7 +129,7 @@ Schrijftaal: Nederlands.
 
 Dit merk voert geen tertiair.
 
-Dit merk voert witte knoptekst. Een tekstlink op een lichte achtergrond staat in de primaire kleur, onderstreept. De witte knoptekst is een bewuste uitzondering op de regel van 4,5 contrast: wit op de knop haalt 2,9, onder de muis 3,7.
+Dit merk voert witte knoptekst. De witte knoptekst is een bewuste uitzondering op de regel van 4,5 contrast: wit op de knop haalt 2,9, onder de muis 3,7.
 
 ## Typografie
 
@@ -236,7 +236,7 @@ Schrijftaal: Nederlands.
 
 Dit merk voert geen tertiair.
 
-Dit merk voert donkere knoptekst. De tekst op een knop staat in de primaire kleur, en een tekstlink op een lichte achtergrond ook, onderstreept.
+Dit merk voert donkere knoptekst. De tekst op een knop staat in de primaire kleur.
 
 ## Typografie
 
@@ -350,7 +350,7 @@ Schrijftaal: Braziliaans-Portugees.
 
 Wit heeft hier de rol van tertiair.
 
-Dit merk voert donkere knoptekst. De tekst op een knop staat in de primaire kleur, en een tekstlink op een lichte achtergrond ook, onderstreept.
+Dit merk voert donkere knoptekst. De tekst op een knop staat in de primaire kleur.
 
 De tinten komen bij dit merk uit het geel, de secundaire kleur. Tint 1 bestaat niet: het geel is daar zelf al te licht voor, een lichtere versie ervan zou er nauwelijks van te onderscheiden zijn.
 
@@ -562,8 +562,8 @@ Elk merk voert dezelfde rollen. Welke hexcode bij welke rol hoort staat in het m
 | Primair | Het donkere anker: koppen, kernzinnen, de footer, donkere secties, de knop terug naar boven, het vak van een tooltip, de tegel EA. |
 | Secundair | De heldere merkkleur: accenten, iconen, gekleurde secties, de tegel EB. |
 | Tertiair | Een derde kleur, voor merken die er een voeren. |
-| Links en knoppen | De vulling van een knop, links in de lopende tekst bij merken met witte knoptekst (behalve DPS, zie het merkblok), en de onderstreping van elke link onder de muis. Altijd een warme kleur, van oranje tot rood, bij elk merk. |
-| Hover | Dezelfde knop onder de muis. Een donkerdere versie van de vorige rol, behalve waar het merkblok anders zegt. |
+| Links en knoppen | De vulling van een primaire knop en de kleur van een primaire link: alleen voor commerciële acties. Altijd een warme kleur, van oranje tot rood, bij elk merk. |
+| Hover | Dezelfde primaire knop onder de muis. Een donkerdere versie van de vorige rol, behalve waar het merkblok anders zegt. |
 | Tint 1 | De donkerste van de drie lichte tinten. Voor een blok dat nog contrast moet dragen. |
 | Tint 2 | Een lichte achtergrond voor een sectie. |
 | Tint 3 | Bijna wit. Voor een sectie die zich net van de pagina moet onderscheiden. |
@@ -578,7 +578,7 @@ Hoe die drie tinten berekend worden is alleen nodig bij een nieuw merk of bij he
 ### Drie harde regels
 
 - Geen enkel merk voert een grijs vlak. Grijs bestaat uitsluitend als bodytekst. Randen en lijnen komen uit de merkkleuren, of uit de primaire kleur met transparantie.
-- De knopkleur komt altijd uit de rol links en knoppen, en nooit uit een hoofdkleur. De enige uitzondering is de knop terug naar boven: die is navigatie en geen oproep tot actie, zie Navigatie in beeld.
+- De vulling van een primaire knop komt altijd uit de rol links en knoppen, en nooit uit een hoofdkleur. De secundaire knop is omlijnd in de primaire kleur, zie Knoppen en links. De knop terug naar boven is navigatie en geen oproep tot actie, zie Navigatie in beeld.
 - Tekst haalt minstens 4,5 contrast op zijn achtergrond, ook op een knop en ook onder de muis. Dat is de norm WCAG AA voor tekst van gewone grootte.
 
 ### Kleur per onderdeel
@@ -587,14 +587,17 @@ Welke rol een onderdeel voert, staat hier. Er komen geen kleuren bij: elk onderd
 
 | Onderdeel | Rol |
 |---|---|
-| Knopvulling | Links en knoppen |
-| Knoptekst | Wit. Bij DST en FL de primaire kleur. |
-| Knop onder de muis | Hover |
-| Tekstlink op een lichte achtergrond | Links en knoppen, onderstreept. Bij DPS, DST en FL de primaire kleur, onderstreept. |
-| Tekstlink op een donkere achtergrond | Wit, onderstreept, bij alle acht merken |
-| Gewicht van een link | Een actielink staat op gewicht 700: de tweede call-to-action (tekstlink met pijl), Lees verder en Lees meer, en de knopstijl Tekst. Elke andere link staat op gewicht 400; kleur en onderstreping maken hem herkenbaar. |
-| Tekstlink onder de muis | De tekstkleur blijft. De onderstreping wordt 3 px dik en krijgt de kleur Links en knoppen. Bij alle acht merken, op een lichte en een donkere achtergrond. |
-| Tweede call-to-action | Een tekstlink met een pijl erachter, geen tweede knop. Hij voert de kleur van de tekstlink op die achtergrond, in het bodyfont op gewicht 700, in gewone letters en onderstreept. |
+| Primaire knop | Links en knoppen, gevuld. Alleen voor de primaire commerciële actie van de pagina. |
+| Knoptekst van de primaire knop | Wit. Bij DST en FL de primaire kleur. |
+| Primaire knop onder de muis | Hover |
+| Secundaire knop | Omlijnd in de primaire kleur, tekst in de primaire kleur; onder de muis gevuld in de primaire kleur met witte tekst. Voor een niet-commerciële actie waar een knop beter werkt dan een link. |
+| Secundaire knop op een donkere achtergrond | Wit omlijnd, witte tekst; onder de muis wit gevuld met tekst in de primaire kleur. In elke held behalve de witte. |
+| Primaire link | Tekstlink met pijl in Links en knoppen, onderstreept, in het bodyfont op gewicht 700 en in gewone letters. Voor een commerciële actie die niet het hoofddoel van de pagina is. Een gewone tekstlink zonder pijl is nooit primair. |
+| Tekstlink op een lichte achtergrond | Primair, onderstreept, bij alle acht merken |
+| Tekstlink op een donkere achtergrond | Wit, onderstreept, bij alle acht merken. Dat geldt ook voor de primaire link. |
+| Gewicht van een link | Een actielink staat op gewicht 700: de primaire link, de pijllink in een kaart, Lees verder en Lees meer, en de knopstijl Tekst. Elke andere link staat op gewicht 400; kleur en onderstreping maken hem herkenbaar. |
+| Tekstlink onder de muis | De tekstkleur blijft. De onderstreping wordt 3 px dik, in dezelfde kleur als de link. Bij alle acht merken, op een lichte en een donkere achtergrond. |
+| Pijllink in een kaart | Leidt de kaart naar een blogpost, dan is de pijllink neutraal: primair. Elke andere kaart leidt de bezoeker naar het aanbod (training, coaching, keynote, cursus, tool, boek): de pijllink is dan een primaire link in Links en knoppen. |
 | Kop | Primair, op een donkere achtergrond wit |
 | Kernzin | Primair, op een donkere achtergrond wit |
 | Knop terug naar boven | Primair met een witte pijl, op een donkere achtergrond wit met een primaire pijl |
@@ -614,11 +617,24 @@ Drie kleuren staan buiten de merktabellen omdat ze een betekenis dragen die bij 
 
 Geen andere groenen, roden of gelen met een functionele betekenis. Een lege ster voert geen functionele kleur maar een merkkleur: de primaire kleur met transparantie.
 
-### Knoppen
+### Knoppen en links
 
 De radius is 6 px, op alle acht merken, voor elke soort knop. Formuliervelden, kaarten, tekstvakken en andere vlakken voeren dezelfde radius.
 
-Een call-to-action voert één knop. Het alternatief ernaast is een tekstlink met een pijl, zie Kleur per onderdeel. Staan er toch twee knoppen naast elkaar, zoals in een formulier, dan renderen ze even groot: gelijke padding, minimumhoogte, lettergrootte en radius.
+De rol bepaalt de kleur, niet de vorm. Een commerciële actie voert de kleur Links en knoppen, al het andere is neutraal in de primaire kleur.
+
+| | Commercieel | Niet commercieel |
+|---|---|---|
+| Knop | Primaire knop: de primaire commerciële actie van de pagina | Secundaire knop: alleen waar een knop beter werkt dan een link |
+| Link | Primaire link: een commerciële actie die niet het hoofddoel is, altijd met pijl | Gewone link: naar informatie, de standaard voor een niet-commerciële actie |
+
+Knop of link kies je met drie vragen, in deze volgorde:
+
+1. Is dit de primaire commerciële actie van de pagina? Dan een primaire knop.
+2. Is het commercieel, maar niet het hoofddoel? Dan een primaire link.
+3. Niet commercieel? Dan een gewone link. Alleen als de bezoeker op de pagina iets gaat doen, zoals een keuzehulp, test of tool starten, wordt het een secundaire knop. Lezen, verdiepen en doorklikken naar informatie blijft een link.
+
+Een call-to-action heeft hooguit twee acties: een primaire of secundaire knop, met daarnaast een primaire link of een secundaire knop. Nooit twee knoppen en een link. Staan er twee knoppen naast elkaar, dan renderen ze even groot: gelijke padding, minimumhoogte, lettergrootte en radius.
 
 ### Longread-navigatie
 
@@ -632,7 +648,7 @@ Deze regels werken de merkwaarden uit voor het web. Ze gelden op alle acht sites
 
 Een pagina begint met de kern en wordt pas verderop gedetailleerder, nooit te complex. Bovenaan staat in één oogopslag waar het over gaat en wat de lezer kan doen. Detail staat lager of achter een uitklapknop.
 
-Een pagina eindigt altijd met een actie: één knop, eventueel met een tekstlink als tweede actie. Een zin vlak voor de knop spreekt de lezer rechtstreeks aan en leidt naar de actie.
+Een pagina eindigt altijd met een actie: een primaire knop, eventueel met een primaire link of secundaire knop als tweede actie. Een zin vlak voor de knop spreekt de lezer rechtstreeks aan en leidt naar de actie.
 
 ### Kruimelpad
 
@@ -652,7 +668,7 @@ Een tooltip legt een begrip uit zonder de tekst te onderbreken. Het woord krijgt
 
 ### Klikbare kaart
 
-Een kaart die naar een andere plek leidt, is als geheel klikbaar: één link om de hele kaart. Onder in de kaart staat een tekstlink met pijl als zichtbare aanwijzing. Onder de muis komt de kaart iets omhoog en krijgt hij een zachte schaduw in de primaire kleur met transparantie, nooit in grijs.
+Een kaart die naar een andere plek leidt, is als geheel klikbaar: één link om de hele kaart. Onder in de kaart staat een tekstlink met pijl als zichtbare aanwijzing, in de kleur die Kleur per onderdeel bij Pijllink in een kaart noemt. Onder de muis komt de kaart iets omhoog en krijgt hij een zachte schaduw in de primaire kleur met transparantie, nooit in grijs.
 
 ## Schrijfstijl
 
@@ -780,7 +796,7 @@ In gewone letters:
 - Body: alinea's, opsommingen en tabelcellen.
 - De pijlerregel boven de H1, die het kruimelpad is.
 - De vraag in een FAQ.
-- De tweede call-to-action, die een tekstlink is en geen knop.
+- De primaire link, die een tekstlink is en geen knop.
 - Elke andere tekstlink, ook de aanwijzing onder in een klikbare kaart en het label van een uitklapknop.
 - Kernzinnen: de openingszin onder een paginatitel, de vraag op een kaart en de slotzin vóór een knop.
 - De uitleg in een tooltip.
