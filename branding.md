@@ -579,7 +579,7 @@ Hoe die drie tinten berekend worden is alleen nodig bij een nieuw merk of bij he
 
 - Geen enkel merk voert een grijs vlak. Grijs bestaat uitsluitend als bodytekst. Randen en lijnen komen uit de merkkleuren, of uit de primaire kleur met transparantie.
 - De vulling van een primaire knop komt altijd uit de rol links en knoppen, en nooit uit een hoofdkleur. De secundaire knop is omlijnd in de primaire kleur, zie Knoppen en links. De knop terug naar boven is navigatie en geen oproep tot actie, zie Navigatie in beeld.
-- Tekst haalt minstens 4,5 contrast op zijn achtergrond, ook op een knop en ook onder de muis. Dat is de norm WCAG AA voor tekst van gewone grootte.
+- Tekst haalt minstens 4,5 contrast op zijn achtergrond, ook op een knop en ook onder de muis. Dat is de norm WCAG AA voor tekst van gewone grootte. Eén bewuste uitzondering: de primaire link voert bij alle acht merken de kleur Links en knoppen, ook waar die op wit of tint 3 minder dan 4,5 haalt (DPS 2,9, DST 2,1, FL 3,3; op tint 3 ook DGA, CVD, SLB en SwS rond 4,3). De pijl en gewicht 700 houden hem herkenbaar.
 
 ### Kleur per onderdeel
 
