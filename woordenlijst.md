@@ -26,7 +26,10 @@ De termen uit `branding.md` in drie talen. Bij twijfel geldt de Nederlandse term
 | Leesbreedte | Line length | Largura de leitura |
 | Knop | Button | Botão |
 | Tekstlink | Text link | Link de texto |
-| Tweede call-to-action | Secondary call to action | Segunda chamada para ação |
+| Primaire knop | Primary button | Botão primário |
+| Secundaire knop | Secondary button | Botão secundário |
+| Primaire link | Primary link | Link primário |
+| Gewone link | Regular link | Link comum |
 | Uitklapknop | Expand toggle | Botão de expandir |
 | Tooltip | Tooltip | Dica |
 | Klikbare kaart | Clickable card | Cartão clicável |
