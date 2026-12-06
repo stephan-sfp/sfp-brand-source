@@ -849,6 +849,18 @@ Modellen, schema’s, grafieken en vergelijkbare uitlegbeelden van de acht netwe
 - Trek boven de footer een dunne scheidingslijn. Zet de bron, als die er is, linksonder en het officiële logo van het publicerende merk rechtsonder. Houd vrije ruimte tussen de lijn, de brontekst, het logo en de onderrand. Lijn de titel en de bron links op elkaar uit.
 - Gebruik het eigen palet, de lettertypen, de logovariant voor de achtergrond en de taal van de publicatie. Schaal het logo proportioneel en behoud de ingebouwde marges. Houd de volledige header en footer zichtbaar, ook bij mobiele weergave.
 
+### Standaardfooter voor infographics
+
+Besluit Stephan, 6 december 2026: de footer van de DGA LSD-infographic vormt, met de gecorrigeerde uitlijning, de standaard voor infographics van alle acht netwerkmerken. Voor deze toepassing vervangt deze opbouw de eerdere footerindeling hierboven en eventuele afwijkende footerindelingen in oudere infographics. De overige DGA-stijlkenmerken worden hiermee niet netwerkbreed.
+
+- De footer heeft twee niveaus. Bovenaan staat één gecentreerde artikelverwijzing tussen twee even lange, subtiele horizontale lijnen. Beide lijnen liggen op de zichtbare verticale middenlijn van de artikeltekst. Verwijs naar het bijbehorende artikel in de taal van de publicatie.
+- Daaronder staan links de passende ronde profielfoto en daarnaast de auteursnaam met de bijbehorende onderregel. Rechts staat het officiële logo van het publicerende merk, inclusief de eigen partner-, eigenaars-, founder- of sloganregel. Gebruik de juiste goedgekeurde foto, auteursvermelding, onderregel en taal voor die publicatie; neem de DGA-tekst niet automatisch over.
+- Lijn de zichtbare boven- en onderrand van foto en volledig logo exact uit. Geef beide dezelfde zichtbare hoogte en verticale middenlijn. Centreer het volledige tekstblok van naam en onderregel op diezelfde middenlijn. Meet de zichtbare contouren, niet de onzichtbare bestandsmarges. Behoud de marges en verhoudingen in het logobestand; positioneer en schaal het bestand als geheel. Gebruik geen losse verticale correctie om het logo hoger of lager te zetten.
+- Houd voldoende horizontale ruimte tussen auteursblok en logo. Pas bij een breed logo de schaal van foto en logo samen of de rij-indeling aan; vervorm het logo niet en verklein tekst niet totdat deze onleesbaar wordt.
+- Gebruik geen aparte gekleurde footerbalk of verticale scheidslijn. De footer blijft op de achtergrond van de infographic. Palet, typografie, logo en teksttaal volgen het merkblok en de netwerknormen; licht en donker krijgen de bijpassende goedgekeurde uitvoering.
+- Behoud de volledige footer in elke export. Controleer de zichtbare bovenrand, onderrand en middenlijn in het uiteindelijke bestand, ook op klein formaat. Hulplijnen zijn alleen voor controle en staan niet in de levering. Maak de artikelverwijzing klikbaar waar het formaat dat ondersteunt; een PNG bevat op zichzelf geen klikbare link.
+
+
 ## Logo-systeem
 
 ### Types
