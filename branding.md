@@ -757,15 +757,17 @@ Een pagina mag van de H1-maat afwijken, maar alleen per pagina en alleen als dat
 
 ### Kernzin
 
-Een kernzin is de ene zin die de boodschap van een blok draagt: de openingszin onder een paginatitel, de vraag op een kaart, de slotzin vóór een knop. Hij staat in Roboto 700, in de primaire kleur en in gewone letters. Onder een paginatitel schaalt hij mee: `clamp(18px, 1.5vw + 12px, 24px)`. Elders staat hij op 18 px. Hooguit één kernzin per blok.
+Een kernzin draagt de boodschap van een blok: de openingstekst onder een paginatitel, de vraag op een kaart, de slotzin vóór een knop. Hij staat in Roboto 700, in de primaire kleur en in gewone letters. Onder een paginatitel schaalt hij mee: `clamp(18px, 1.5vw + 12px, 24px)`. Elders staat hij op 18 px. Hooguit één kernzin per blok.
+
+Een kernzin beslaat hooguit drie regels, ook op een breed scherm. Onder een paginatitel mag hij uit meer dan één zin bestaan; elders is hij één zin. Is de tekst langer, dan is het een gewone alinea.
 
 Een kernzin is geen ondertitel. Een ondertitel staat in het kopfont en in hoofdletters; een kernzin is een gewone zin die leesbaar moet blijven.
 
 ### Leesbreedte en afbreken
 
-Lopende tekst en kernzinnen lopen tot ongeveer 66 tekens per regel. Alle tekst in één blok houdt dezelfde breedte aan, zodat de rechterrand niet verspringt.
+Alle tekst in één blok houdt dezelfde breedte aan, zodat de rechterrand niet verspringt.
 
-Koppen en kernzinnen breken gebalanceerd af (`text-wrap: balance`): even lange regels, geen los woord op de laatste regel. Koppen krijgen geen automatische woordafbreking (`hyphens: manual`).
+Koppen breken gebalanceerd af (`text-wrap: balance`): even lange regels, geen los woord op de laatste regel. Kernzinnen breken gewoon af, zonder los woord op de laatste regel (`text-wrap: pretty`). Koppen krijgen geen automatische woordafbreking (`hyphens: manual`).
 
 ### Kopblokken
 
@@ -798,7 +800,7 @@ In gewone letters:
 - De vraag in een FAQ.
 - De primaire link, die een tekstlink is en geen knop.
 - Elke andere tekstlink, ook de aanwijzing onder in een klikbare kaart en het label van een uitklapknop.
-- Kernzinnen: de openingszin onder een paginatitel, de vraag op een kaart en de slotzin vóór een knop.
+- Kernzinnen: de openingstekst onder een paginatitel, de vraag op een kaart en de slotzin vóór een knop.
 - De uitleg in een tooltip.
 - Alles in een formulier: het opschrift van een veld, de helptekst, de tijdelijke tekst in het veld, de foutmelding en de invoer van de bezoeker.
 - Adresgegevens, juridische teksten, en alles wat een eigennaam, domein of e-mailadres letterlijk moet weergeven.
