@@ -685,6 +685,8 @@ Deze stijl geldt voor alle acht merken, in elke taal en op elke plek: siteconten
 
 De je-vorm, nooit de u-vorm: `je`, `jij`, `jou` en `jouw`. Dit geldt voor DPS, DGA, CVD en DST, en voor het Nederlandse deel van SFP en SLB.
 
+We beginnen een voorbeeld meteen met de concrete situatie. We laten inleidingen als ‘Stel, …’, ‘Stel dat …’ en ‘Stel je voor …’ weg. Een opdracht als ‘Stel een vraag’ kan gewoon.
+
 > [Merk] schrijft altijd in het Nederlands. Onze stijl is bondig en zakelijk, onze toon informatief en overtuigend. We schrijven in de actieve vorm, vermijden de naamwoordstijl en schrappen overbodige details. Bovendien spreken we de lezer direct aan met 'je', 'jij', 'jou' en 'jouw'.
 
 SFP en SLB voeren twee talen, dus bij die twee luidt de eerste regel anders. Voor SFP: "School for Professionals schrijft in het Engels en in het Nederlands. Voor beide talen geldt: onze stijl is bondig en zakelijk en onze toon informatief en overtuigend." Voor SLB dezelfde constructie met de merknaam erin.
