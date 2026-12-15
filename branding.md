@@ -687,6 +687,13 @@ De je-vorm, nooit de u-vorm: `je`, `jij`, `jou` en `jouw`. Dit geldt voor DPS, D
 
 We beginnen een voorbeeld meteen met de concrete situatie. We laten inleidingen als ‘Stel, …’, ‘Stel dat …’ en ‘Stel je voor …’ weg. Een opdracht als ‘Stel een vraag’ kan gewoon.
 
+- **Schrijf economisch.** Schrap woorden als ‘dus’, ‘overigens’, ‘eens’ en ‘vaak’ als ze niets toevoegen. Behoud ze als ze de betekenis nuanceren.
+- **Bewaak het ritme.** Kies bij opsommingen waar mogelijk voor een drieslag. Laat de inhoud bepalen hoeveel onderdelen nodig zijn.
+- **Behoud betekenisvolle constructies.** Laat ‘niet alleen … maar ook’ staan als die formulering een belangrijk onderscheid benadrukt.
+- **Wees zuinig met aankondigingszinnen.** Laat ze weg als de volgende passage of keuzehulp voor zich spreekt. Gebruik ze als ze de lezer helpen begrijpen waarom iets volgt of wat hij ermee kan doen.
+- **Wissel concreet en abstract af.** Begin bijvoorbeeld met een herkenbare situatie en leg daarna uit welk inzicht de lezer ook in andere situaties kan toepassen.
+- **Varieer de vorm.** Geef vergelijkbare onderdelen een herkenbare opbouw. Kies per passage of een voorbeeld of waarschuwing beter tot zijn recht komt in de lopende tekst of in een apart kader.
+
 > [Merk] schrijft altijd in het Nederlands. Onze stijl is bondig en zakelijk, onze toon informatief en overtuigend. We schrijven in de actieve vorm, vermijden de naamwoordstijl en schrappen overbodige details. Bovendien spreken we de lezer direct aan met 'je', 'jij', 'jou' en 'jouw'.
 
 SFP en SLB voeren twee talen, dus bij die twee luidt de eerste regel anders. Voor SFP: "School for Professionals schrijft in het Engels en in het Nederlands. Voor beide talen geldt: onze stijl is bondig en zakelijk en onze toon informatief en overtuigend." Voor SLB dezelfde constructie met de merknaam erin.
