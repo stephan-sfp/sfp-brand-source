@@ -681,6 +681,18 @@ Deze stijl geldt voor alle acht merken, in elke taal en op elke plek: siteconten
 - We schrappen overbodige details.
 - We spreken de lezer direct aan.
 
+### De alinea als bouwsteen
+
+**De alinea is de fundamentele bouwsteen van een heldere tekst.** Bepaal wat de lezer na deze alinea moet begrijpen. Kies daarvoor een van de drie uitlegtrechters van Stephan Borggreve.
+
+- **Context • Details • Inzicht** als de lezer via concrete informatie tot het inzicht komt.
+- **Context • Inzicht • Details** als de lezer eerst de situatie moet herkennen om het inzicht te begrijpen.
+- **Inzicht • Context • Details** als je meteen de kern wilt geven en daarna wilt laten zien wanneer en hoe die geldt.
+
+**Geef altijd context vóór details.** Lees de vorige en de volgende alinea mee. Kies de volgorde die de gedachtegang van de hele paragraaf het best ondersteunt.
+
+Dit auteursprincipe geldt voor elke volle alinea. Brugzinnen, geïsoleerde uitspraken en andere elementen die voor spanning of leesbaarheid zorgen vallen erbuiten.
+
 ### Nederlands
 
 De je-vorm, nooit de u-vorm: `je`, `jij`, `jou` en `jouw`. Dit geldt voor DPS, DGA, CVD en DST, en voor het Nederlandse deel van SFP en SLB.
