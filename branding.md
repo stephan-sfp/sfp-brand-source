@@ -636,6 +636,8 @@ Knop of link kies je met drie vragen, in deze volgorde:
 
 Een call-to-action heeft hooguit twee acties: een primaire of secundaire knop, met daarnaast een primaire link of een secundaire knop. Nooit twee knoppen en een link. Staan er twee knoppen naast elkaar, dan renderen ze even groot: gelijke padding, minimumhoogte, lettergrootte en radius.
 
+Een knoptekst staat op elke breedte op één regel, ook op een telefoon van 390 px. Dat geldt voor elke knop: knopblokken, formulierknoppen, tabs en knoppen in blokken van SFP Page Config. Past de tekst niet, maak hem korter. Een knoptekst heeft nooit een uitroepteken. Richtgetallen op 390 px: formulierknop tot 24 tekens, twee tabs naast elkaar tot 18, knop in een vervolgvlak tot 22. Antwoordknoppen in kennistoetsen en tooltegels vallen erbuiten.
+
 ### Longread-navigatie
 
 De hoofdstukbalk voert de kleur voor links en knoppen. De inhoudsopgave voert de primaire merkkleur, bij alle acht merken. Knoppen en de inhoudsopgave gebruiken het H2-tot-H6-lettertype van het merk, op gewicht 900.
