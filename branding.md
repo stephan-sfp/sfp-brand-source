@@ -699,6 +699,7 @@ De je-vorm, nooit de u-vorm: `je`, `jij`, `jou` en `jouw`. Dit geldt voor DPS, D
 
 We beginnen een voorbeeld meteen met de concrete situatie. We laten inleidingen als ‘Stel, …’, ‘Stel dat …’ en ‘Stel je voor …’ weg. Een opdracht als ‘Stel een vraag’ kan gewoon.
 
+- **Vermijd waar mogelijk ‘je je’.** Kies een natuurlijke formulering die de betekenis behoudt. Schrijf bijvoorbeeld ‘Bereid je goed voor’ in plaats van ‘Zorg dat je je goed voorbereidt’.
 - **Schrijf economisch.** Schrap woorden als ‘dus’, ‘overigens’, ‘eens’ en ‘vaak’ als ze niets toevoegen. Behoud ze als ze de betekenis nuanceren.
 - **Bewaak het ritme.** Kies bij opsommingen waar mogelijk voor een drieslag. Laat de inhoud bepalen hoeveel onderdelen nodig zijn.
 - **Behoud betekenisvolle constructies.** Laat ‘niet alleen … maar ook’ staan als die formulering een belangrijk onderscheid benadrukt.
