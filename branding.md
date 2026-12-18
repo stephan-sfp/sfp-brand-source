@@ -683,6 +683,12 @@ Deze stijl geldt voor alle acht merken, in elke taal en op elke plek: siteconten
 - We schrappen overbodige details.
 - We spreken de lezer direct aan.
 
+### De tekst als zelfstandig geheel
+
+De hoofdtekst vormt een zelfstandig, samenhangend en overtuigend geheel. Ook zonder illustraties, kaders, video's en interactieve elementen moet de lezer de redenering kunnen volgen, de belangrijkste inzichten begrijpen en de adviezen kunnen toepassen.
+
+Deze afspraak geldt voor artikelen, boeken, e-books en andere tekstgedreven publicaties.
+
 ### De alinea als bouwsteen
 
 **De alinea is de fundamentele bouwsteen van een heldere tekst.** Bepaal wat de lezer na deze alinea moet begrijpen. Kies daarvoor een van de drie uitlegtrechters van Stephan Borggreve.
