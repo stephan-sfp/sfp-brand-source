@@ -285,7 +285,7 @@ De bestanden staan in `logos/slb/`. Type D bestaat bij dit merk in twee talen: h
 
 Voor Nederlandstalige en Engelstalige SLB-websitebeelden gelden de volledige sjablonen `SLB-nl.svg` en `SLB-en.svg`. Beide hebben een witte titel in Rubik Mono One in hoofdletters, een dunne scheidingslijn met links een kort wit accent en een vrij inhoudsvlak. De bron staat linksonder in Roboto.
 
-Op de donkere footer van informatieve websitebeelden staat het witte logo rechtsonder. Nederlandstalige beelden gebruiken het [eigenaarslogo](logos/slb/svg/db-stephan-borggreve-eigenaarslogo-alternatief-1.svg) en Engelstalige beelden het [founderlogo](logos/slb/svg/db-stephan-borggreve-founderlogo-alternatief-1.svg). Op een tekenvlak van 1120 × 700 pixels beslaat het logovak 340 × 68 pixels op x=734 en y=614,5. Bij andere formaten schaalt het logovak proportioneel mee.
+Op de donkere footer van informatieve websitebeelden staat het witte logo volgens de [netwerkafspraak voor de logopositie](#header-en-footer-van-informatieve-websitebeelden). Nederlandstalige beelden gebruiken het [eigenaarslogo](logos/slb/svg/db-stephan-borggreve-eigenaarslogo-alternatief-1.svg) en Engelstalige beelden het [founderlogo](logos/slb/svg/db-stephan-borggreve-founderlogo-alternatief-1.svg). Op een tekenvlak van 1120 × 700 pixels is het logovak 340 × 68 pixels en ligt de bovenrand op y=614,5. Met voettekst staat het vak op x=734 en zonder voettekst op x=390. Bij andere formaten schaalt het logovak proportioneel mee.
 
 De drie achtergronden zijn `#FFFFFF`, `#242E51` en `#23D366`. De tegels EA en EB staan op navy en groen.
 
@@ -878,8 +878,8 @@ Voor de kopfonts sluit de norm gewicht 700 uit: Archivo, Nunito en Rubik staan h
 Modellen, schema’s, grafieken en vergelijkbare uitlegbeelden van de acht netwerkmerken gebruiken dezelfde header en footer als het DPS-schema *Vijf stadia voor een goede talk*. Dit geldt voor nieuwe beelden en voor de aanpassing van bestaande beelden.
 
 - Zet de korte titel linksboven in de koptypografie van het publicerende merk. Trek eronder een dunne lijn over de inhoudsbreedte, met links een kort accent in de merkkleur. De illustratie staat tussen deze lijn en de footer.
-- Trek boven de footer een dunne scheidingslijn. Zet de bron, als die er is, linksonder en het officiële logo van het publicerende merk rechtsonder. Houd vrije ruimte tussen de lijn, de brontekst, het logo en de onderrand. Lijn de titel en de bron links op elkaar uit.
-- **Uitzondering voor websitekaarten van DPS.** Staat onder de scheidingslijn alleen het logo? Centreer het dan horizontaal over de volle breedte van de kaart. Houd het logo op dezelfde hoogte en behoud de afmetingen en marges. Staat er een bronvermelding of andere tekst, zoals de naam en rol bij een protip? Laat de tekst links en het logo rechts staan.
+- Trek boven de footer een dunne scheidingslijn. Houd vrije ruimte tussen de lijn, de inhoud van de footer en de onderrand.
+- **Logopositie voor alle acht merken.** Staat onder de lijn alleen het officiële logo van het publicerende merk? Centreer het dan horizontaal over de volle breedte van het beeld. Behoud de hoogte, de afmetingen en de vrije ruimte rond het logo. Staat er een bronvermelding of andere tekst, zoals de naam en rol bij een protip? Zet de tekst linksonder en het logo rechtsonder. Lijn de tekst links uit met de titel. Dit geldt ook voor eerder goedgekeurde websitekaarten.
 - Gebruik het eigen palet, de lettertypen, de logovariant voor de achtergrond en de taal van de publicatie. Schaal het logo proportioneel en behoud de ingebouwde marges. Houd de volledige header en footer zichtbaar, ook bij mobiele weergave.
 
 ### Standaardfooter voor infographics
