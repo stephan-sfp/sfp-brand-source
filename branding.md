@@ -879,6 +879,7 @@ Modellen, schema’s, grafieken en vergelijkbare uitlegbeelden van de acht netwe
 
 - Zet de korte titel linksboven in de koptypografie van het publicerende merk. Trek eronder een dunne lijn over de inhoudsbreedte, met links een kort accent in de merkkleur. De illustratie staat tussen deze lijn en de footer.
 - Trek boven de footer een dunne scheidingslijn. Zet de bron, als die er is, linksonder en het officiële logo van het publicerende merk rechtsonder. Houd vrije ruimte tussen de lijn, de brontekst, het logo en de onderrand. Lijn de titel en de bron links op elkaar uit.
+- **Uitzondering voor websitekaarten van DPS.** Staat onder de scheidingslijn alleen het logo? Centreer het dan horizontaal over de volle breedte van de kaart. Houd het logo op dezelfde hoogte en behoud de afmetingen en marges. Staat er een bronvermelding of andere tekst, zoals de naam en rol bij een protip? Laat de tekst links en het logo rechts staan.
 - Gebruik het eigen palet, de lettertypen, de logovariant voor de achtergrond en de taal van de publicatie. Schaal het logo proportioneel en behoud de ingebouwde marges. Houd de volledige header en footer zichtbaar, ook bij mobiele weergave.
 
 ### Standaardfooter voor infographics
