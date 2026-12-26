@@ -48,7 +48,7 @@ Loop na afloop je uitvoer langs deze bron en meld wat je hebt nagekeken.
 | Typografie | het H1-font, H2 tot H6, de groottes, de kernzin, de leesbreedte en het afbreken, en de woordafstand als het merk Rubik Mono One voert |
 | Hoofdletters | de twee lijsten bij Hoofdlettergebruik en de controle van lettertype én hoofdlettergebruik bij elke geëxporteerde illustratie en infographic |
 | Logo | de kleurversie die bij de achtergrond hoort, en de naam die type D bij dit merk draagt |
-| Schrijfstijl | de taal van het merk, de juiste aanspreekvorm, actieve vorm, geen naamwoordstijl |
+| Schrijfstijl | [Centrale gids en taalafspraken](#schrijfstijl) |
 | Knoppen en velden | de tabel Kleur per onderdeel, contrast minstens 4,5 ook onder de muis, radius 6 px voor knoppen, formuliervelden, kaarten en vlakken, de vier soorten: primaire knop, secundaire knop, primaire link en gewone link, en hooguit twee acties per call-to-action |
 | Merkwaarden | de controlevragen van Robuust, Eenvoudig en Aansprekend |
 | Pagina-opbouw | kern bovenaan, een actie als slot, navigatie in beeld, en de regels voor uitklappen, tooltip en klikbare kaart |
@@ -674,72 +674,27 @@ Een kaart die naar een andere plek leidt, is als geheel klikbaar: één link om 
 
 ## Schrijfstijl
 
-Deze stijl geldt voor alle acht merken, in elke taal en op elke plek: sitecontent, e-mail, advertenties, social, presentatiemateriaal en AI-gegenereerde tekst.
-
-- We schrijven bondig en zakelijk.
-- Onze toon is informatief en overtuigend.
-- We schrijven in de actieve vorm.
-- We vermijden de naamwoordstijl. Dus "we beoordelen je pitch" en niet "de beoordeling van je pitch vindt plaats".
-- We schrappen overbodige details.
-- We spreken de lezer direct aan.
+Voor alle acht merken en kanalen geldt de [centrale schrijfstijlgids](https://github.com/stephan-sfp/sfp-handleiding-content/blob/main/schrijfstijl/Centrale-stijlgids-Stephan.md) in het besloten contenthandboek. Gebruik de actuele versie en de bijbehorende woordlijsten. Deze merkbron bepaalt per merk de taalkeuze en huisstijl. Ontbreekt toegang, gebruik dan een geverifieerde kopie met revisie en meld welke versie je gebruikt.
 
 ### De tekst als zelfstandig geheel
 
-De hoofdtekst vormt een zelfstandig, samenhangend en overtuigend geheel. Ook zonder illustraties, kaders, video's en interactieve elementen moet de lezer de redenering kunnen volgen, de belangrijkste inzichten begrijpen en de adviezen kunnen toepassen.
-
-Deze afspraak geldt voor artikelen, boeken, e-books en andere tekstgedreven publicaties.
+[De tekst als zelfstandig geheel](https://github.com/stephan-sfp/sfp-handleiding-content/blob/main/schrijfstijl/Centrale-stijlgids-Stephan.md#de-tekst-als-geheel)
 
 ### De alinea als bouwsteen
 
-**De alinea is de fundamentele bouwsteen van een heldere tekst.** Bepaal wat de lezer na deze alinea moet begrijpen. Kies daarvoor een van de drie uitlegtrechters van Stephan Borggreve.
-
-- **Context • Details • Inzicht** als de lezer via concrete informatie tot het inzicht komt.
-- **Context • Inzicht • Details** als de lezer eerst de situatie moet herkennen om het inzicht te begrijpen.
-- **Inzicht • Context • Details** als je meteen de kern wilt geven en daarna wilt laten zien wanneer en hoe die geldt.
-
-**Geef altijd context vóór details.** Lees de vorige en de volgende alinea mee. Kies de volgorde die de gedachtegang van de hele paragraaf het best ondersteunt.
-
-Dit auteursprincipe geldt voor elke volle alinea. Brugzinnen, geïsoleerde uitspraken en andere elementen die voor spanning of leesbaarheid zorgen vallen erbuiten.
+[Uitlegtrechters en uitzonderingen](https://github.com/stephan-sfp/sfp-handleiding-content/blob/main/schrijfstijl/Centrale-stijlgids-Stephan.md#5-alineas-en-uitlegtrechters)
 
 ### Nederlands
 
-De je-vorm, nooit de u-vorm: `je`, `jij`, `jou` en `jouw`. Dit geldt voor DPS, DGA, CVD en DST, en voor het Nederlandse deel van SFP en SLB.
-
-We beginnen een voorbeeld meteen met de concrete situatie. We laten inleidingen als ‘Stel, …’, ‘Stel dat …’ en ‘Stel je voor …’ weg. Een opdracht als ‘Stel een vraag’ kan gewoon.
-
-- **Vermijd waar mogelijk ‘je je’.** Kies een natuurlijke formulering die de betekenis behoudt. Schrijf bijvoorbeeld ‘Bereid je goed voor’ in plaats van ‘Zorg dat je je goed voorbereidt’.
-- **Schrijf economisch.** Schrap woorden als ‘dus’, ‘overigens’, ‘eens’ en ‘vaak’ als ze niets toevoegen. Behoud ze als ze de betekenis nuanceren.
-- **Bewaak het ritme.** Kies bij opsommingen waar mogelijk voor een drieslag. Laat de inhoud bepalen hoeveel onderdelen nodig zijn.
-- **Behoud betekenisvolle constructies.** Laat ‘niet alleen … maar ook’ staan als die formulering een belangrijk onderscheid benadrukt.
-- **Wees zuinig met aankondigingszinnen.** Laat ze weg als de volgende passage of keuzehulp voor zich spreekt. Gebruik ze als ze de lezer helpen begrijpen waarom iets volgt of wat hij ermee kan doen.
-- **Wissel concreet en abstract af.** Begin bijvoorbeeld met een herkenbare situatie en leg daarna uit welk inzicht de lezer ook in andere situaties kan toepassen.
-- **Varieer de vorm.** Geef vergelijkbare onderdelen een herkenbare opbouw. Kies per passage of een voorbeeld of waarschuwing beter tot zijn recht komt in de lopende tekst of in een apart kader.
-
-> [Merk] schrijft altijd in het Nederlands. Onze stijl is bondig en zakelijk, onze toon informatief en overtuigend. We schrijven in de actieve vorm, vermijden de naamwoordstijl en schrappen overbodige details. Bovendien spreken we de lezer direct aan met 'je', 'jij', 'jou' en 'jouw'.
-
-SFP en SLB voeren twee talen, dus bij die twee luidt de eerste regel anders. Voor SFP: "School for Professionals schrijft in het Engels en in het Nederlands. Voor beide talen geldt: onze stijl is bondig en zakelijk en onze toon informatief en overtuigend." Voor SLB dezelfde constructie met de merknaam erin.
+[Nederlands](https://github.com/stephan-sfp/sfp-handleiding-content/blob/main/schrijfstijl/Centrale-stijlgids-Stephan.md#nederlands)
 
 ### Engels
 
-`you` en `your`. Dit geldt voor SwS, en voor SFP en SLB, die het Engels als eerste taal voeren.
-
-De spelling is Oxford-Engels: Britse woordbeelden met de uitgang `-ize`.
-
-- Brits woordbeeld: `colour`, `behaviour`, `centre`, `licence`, `travelled`, `programme`.
-- Uitgang `-ize` en `-ization`: `organize`, `realize`, `recognize`, `organization`.
-- Woorden op `-yse` houden `-yse`: `analyse`, `paralyse`. Die komen niet uit het Grieks en volgen de `-ize`-regel niet.
-
-Dus nooit `color` of `center`, en nooit `organise`.
-
-> At [brand], we write in English. Our style is concise and professional, and our tone is informative and persuasive. We use the active voice, avoid nominalizations, and omit unnecessary details. Additionally, we address the reader directly using 'you' and 'your'.
-
-Bij SFP en SLB luidt de eerste regel anders, omdat die merken twee talen voeren. Voor SFP: "At School for Professionals, we write in both English and Dutch."
+[Engels](https://github.com/stephan-sfp/sfp-handleiding-content/blob/main/schrijfstijl/Centrale-stijlgids-Stephan.md#engels)
 
 ### Braziliaans-Portugees
 
-`você` en `seu` of `sua`, altijd. Nooit `tu`, ook niet waar regionaal Braziliaans gebruik dat toelaat. Dit geldt voor FL.
-
-> A Fala Liberada escreve sempre em português do Brasil. Nosso estilo é conciso e profissional, e nosso tom é informativo e persuasivo. Escrevemos na voz ativa, evitamos nominalizações e cortamos detalhes desnecessários. Além disso, falamos diretamente com o leitor usando 'você' e 'seu'.
+[Braziliaans-Portugees](https://github.com/stephan-sfp/sfp-handleiding-content/blob/main/schrijfstijl/Centrale-stijlgids-Stephan.md#braziliaans-portugees)
 
 ## Typografie
 
