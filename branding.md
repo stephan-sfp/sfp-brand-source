@@ -578,7 +578,7 @@ De twee reeksen hebben elk hun eigen nummering. Kies in de vormenbibliotheek de 
 | 04 | Fotostrook met accent | Foto rechtsboven naast de kop, met ruimte voor de inhoud eronder | Drie lagen | Elk van drie punten verbinden met zijn eigen voorbeeld |
 | 05 | Fotovenster B of A | Eén foto naast één gedachte | Langs de cijfers | De nummering links van een reeks volgen |
 | 06 | Overgang B of A | Een hoofdstuk of nieuwe fase openen | Doorlopende golf | De middelste stap benadrukken |
-| 07 | Tweeluik, alleen B | Twee gelijkwaardige foto’s verbinden met een gebogen naad | Twee hoeken | Linksboven openen en rechtsonder afsluiten met een vrij midden |
+| 07 | Tweeluik, alleen B | Twee gelijkwaardige foto’s verbinden of [een protip en een portret](#protips-voor-alle-acht-merken) scheiden met een gebogen naad | Twee hoeken | Linksboven openen en rechtsonder afsluiten met een vrij midden |
 | 08 | Vraagvlak B of A | Eén vraag of kernzin uitlichten | Voetgolf | De inhoud boven de vaste voet rustig afsluiten |
 
 Bij Fotovenster, Overgang en Vraagvlak heeft **B met accent** de voorkeur. **A zonder accent** geeft rust als een ander onderdeel al de nadruk krijgt. De ingetogen golven liggen op de achtergrond. Tekst, gezichten, gebaren, cijfers, verwijzingen en logo’s blijven vrij van de snijrand en goed zichtbaar. Bestaande afspraken over sjablonen, bronfoto’s, koppen en voeten blijven gelden.
@@ -868,6 +868,15 @@ Modellen, schema’s, grafieken en vergelijkbare uitlegbeelden van de acht netwe
 - Trek boven de footer een dunne scheidingslijn. Houd vrije ruimte tussen de lijn, de inhoud van de footer en de onderrand.
 - **Logopositie voor alle acht merken.** Staat onder de lijn alleen het officiële logo van het publicerende merk? Centreer het dan horizontaal over de volle breedte van het beeld. Behoud de hoogte, de afmetingen en de vrije ruimte rond het logo. Staat er een bronvermelding of andere tekst, zoals de naam en rol bij een protip? Zet de tekst linksonder en het logo rechtsonder. Lijn de tekst links uit met de titel. Dit geldt ook voor eerder goedgekeurde websitekaarten.
 - Gebruik het eigen palet, de lettertypen, de logovariant voor de achtergrond en de taal van de publicatie. Schaal het logo proportioneel en behoud de ingebouwde marges. Houd de volledige header en footer zichtbaar, ook bij mobiele weergave.
+
+### Protips voor alle acht merken
+
+Voor nieuwe en bijgewerkte protips van SFP, DPS, DGA, CVD, DST, SLB, SwS en FL geldt de opmaak van **DPS-kaart 75 met de verticale golf**. De kaart meet 2240 × 1400 px. De tip staat links, het portret rechts. Elk merk gebruikt zijn eigen taal, koptypografie, kleuren, accent en officiële logo.
+
+- De tip begint op de linkermarge van de kop en staat verticaal in het midden tussen de koplijn en de voetlijn. De tekst staat in de vetgedrukte bodyletter, in gewone zinsopmaak. Alle woorden hebben dezelfde kleur en hetzelfde gewicht. Bij een nieuwe opmaak blijft de bestaande tip woordelijk gelijk.
+- De gebogen naad van [hoofdvorm 07, Tweeluik B](#beeldtaal), volgt de schouder. De snijrand is scherp, zonder vervaging. Tussen de tip en de golf blijft ruimte. Het accent van de eigen merkvariant blijft vrij van de tekst en het gezicht.
+- Bij tips van Stephan staat rechts zijn vaste vrijstaande portret, op dezelfde schaal en in dezelfde verhouding als op kaart 75. Boven het hoofd blijft ruimte tot de koplijn. Het portret sluit onderaan precies aan op de bovenrand van de volledig zichtbare voetlijn.
+- Het diagonale toonverloop in de donkere achtergrondkleur loopt door achter de kop en de footer. Onder de voetlijn staan de volledige naam en de toepasselijke rol van de spreker links en het merklogo rechts.
 
 ### Standaardfooter voor infographics
 
