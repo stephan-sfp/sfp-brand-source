@@ -36,7 +36,7 @@ Heeft een merk een uitzondering op een netwerknorm, dan staat die opgeschreven: 
 
 ## Bij elke visuele uiting
 
-Lees voor de acht netwerkmerken altijd [Beeldtaal](#beeldtaal), ook als de opdracht geen vorm noemt. Weeg de mogelijkheden bij de eerste schets en bij elke revisie of beoordeling. Noteer in het werkverslag per uiting welke reeks, vorm en variant je kiest en waarom, of waarom je de vorm weglaat. Controleer die keuze op de uiteindelijke weergave per formaat. Meld wat je nog niet kon zien. Wijzig bestaande uitingen of sjablonen alleen in opdracht.
+Lees voor de acht netwerkmerken altijd [Beeldtaal](#beeldtaal), ook als de opdracht geen vorm noemt. Weeg de mogelijkheden bij de eerste schets en bij elke revisie of beoordeling. Motiveer in het werkverslag per uiting de keuze voor licht of donker. Vermeld ook de reeks, vorm en variant en waarom die passen, of waarom je de vorm weglaat. Controleer beide keuzes op de uiteindelijke weergave per formaat. Meld wat je nog niet kon zien. Wijzig bestaande uitingen of sjablonen alleen in opdracht.
 
 ## Benoem het merk dat je aanhoudt
 
@@ -52,7 +52,7 @@ Loop na afloop je uitvoer langs deze bron en meld wat je hebt nagekeken.
 | Typografie | het H1-font, H2 tot H6, de groottes, de kernzin, de leesbreedte en het afbreken, en de woordafstand als het merk Rubik Mono One voert |
 | Hoofdletters | de twee lijsten bij Hoofdlettergebruik en de controle van lettertype én hoofdlettergebruik bij elke geëxporteerde illustratie en infographic |
 | Logo | de kleurversie die bij de achtergrond hoort, en de naam die type D bij dit merk draagt |
-| Beeldtaal | [Hoofdvormen, achtergrondgolven en de keuze per uiting](#beeldtaal) |
+| Beeldtaal | [Hoofdvormen en achtergrondgolven in licht en donker](#beeldtaal) |
 | Schrijfstijl | [Centrale gids en taalafspraken](#schrijfstijl) |
 | Knoppen en velden | de tabel Kleur per onderdeel, contrast minstens 4,5 ook onder de muis, radius 6 px voor knoppen, formuliervelden, kaarten en vlakken, de vier soorten: primaire knop, secundaire knop, primaire link en gewone link, en hooguit twee acties per call-to-action |
 | Merkwaarden | de controlevragen van Robuust, Eenvoudig en Aansprekend |
@@ -562,11 +562,13 @@ Denk aan LEGO: losse blokken die precies op elkaar passen, waarmee je zonder bou
 
 De **hoofdvormen** maken het merk herkenbaar. Op prominente openingen zoals een hero, voorpagina of titeldia is de boog met de tweede merkkleur het uitgangspunt. De **achtergrondgolven** geven samenhang of richting aan de inhoud. Een ingetogen vlak kan bijvoorbeeld drie vuistregels groeperen zonder om aandacht te vragen. Bij een volle tabel kan een uitvoering **zonder vorm** de cijfers het best leesbaar houden.
 
-De twee reeksen hebben elk hun eigen nummering. De vorm, uitsnede en kleuren volgen de goedgekeurde uitvoering van het betreffende merk in de visuele vormenbibliotheek.
+**Licht en donker zijn voor alle acht merken goedgekeurd.** Weeg beide uitvoeringen vanaf de eerste schets af. Wat helpt de kijker de boodschap op dit formaat te zien en te lezen? Zo kan een donkere opening de aandacht op één kernzin vestigen en een lichte achtergrond rust geven aan een werkblad. Ook bij een vrij vlak telt die afweging. Volg bestaande afspraken over de achtergrond van een vast sjabloon. Werk beide uitvoeringen alleen uit als de toepassing of de opdracht daarom vraagt.
+
+De twee reeksen hebben elk hun eigen nummering. Kies in de vormenbibliotheek de juiste uitvoering voor het merk. In licht en donker blijven de vorm, de foto-uitsnede en de voorkeur voor een variant gelijk. In de lichte voorbeelden staan de koppen en cijfers in de primaire merkkleur. Gebruik de bijbehorende accenten en de logoversie voor de gekozen ondergrond. Controleer de leesbaarheid en het contrast op elk eindformaat.
 
 | Nr. | Hoofdvorm | Toepassing | Achtergrondgolf | Toepassing |
 |---|---|---|---|---|
-| 01 | Bovenkant met accent | Prominente opening met kop links en foto rechts | Middenvlak | Verwante regels groeperen op één lichter vlak |
+| 01 | Bovenkant met accent | Prominente opening met kop links en foto rechts | Middenvlak | Verwante regels groeperen op één vlak met een subtiel kleurverschil |
 | 02 | Onderkant B3 | Lage foto met een dunne lijn die na het webadres begint | Zachte overgang | Een nieuw onderdeel rustig inleiden |
 | 03 | Zijvlak B | Nummers of bedragen rechts op dezelfde hoogte als de bijbehorende regels | Dubbele golf | Gelijkwaardige punten bijeenhouden |
 | 04 | Fotostrook met accent | Foto rechtsboven naast de kop, met ruimte voor de inhoud eronder | Drie lagen | Elk van drie punten verbinden met zijn eigen voorbeeld |

@@ -14,6 +14,8 @@ De termen uit `branding.md` in drie talen. Bij twijfel geldt de Nederlandse term
 | Hoofdvorm | Primary shape | Forma principal |
 | Achtergrondgolf | Background wave | Onda de fundo |
 | Vormenbibliotheek | Shape library | Biblioteca de formas |
+| Lichte uitvoering | Light version | Versão clara |
+| Donkere uitvoering | Dark version | Versão escura |
 | Drift | Drift | Desvio |
 | Primair | Primary | Primária |
 | Secundair | Secondary | Secundária |
