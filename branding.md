@@ -1,6 +1,6 @@
 # Branding School for Professionals
 
-Dit document is de bron van waarheid voor de merkidentiteit van de acht bestaande netwerkmerken en Reviravolta Publishing: kleuren, typografie, logo's, [beeldtaal](#beeldtaal) en de regels die voor het hele netwerk gelden. Reviravolta is de eigen uitgeverij; het goedgekeurde logo staat in het eigen merkblok. Verwijs hiernaar vanuit een AI met dit adres:
+Dit document is de bron van waarheid voor de merkidentiteit van de acht bestaande netwerkmerken en Reviravolta Publishing: kleuren, typografie, logo's, [SFP-beeldtaal](#beeldtaal) en de regels die voor het hele netwerk gelden. Reviravolta is de eigen uitgeverij; het goedgekeurde logo staat in het eigen merkblok. Verwijs hiernaar vanuit een AI met dit adres:
 
 `https://raw.githubusercontent.com/stephan-sfp/sfp-brand-source/main/branding.md`
 
@@ -28,6 +28,8 @@ De merkcodes fungeren als sneltoetsen met de opdracht om alles van dat merk aan 
 
 Hoofdletters of kleine letters maken niet uit: `dst` en `DST` zijn hetzelfde. In het geval van twee codes activeer je beide merkblokken, netwerknormen en schrijfstijlen. Je vermengt ze nooit.
 
+In de naam [SFP-beeldtaal](#beeldtaal) telt SFP niet als merkcode. Bij ‘DPS • SFP-beeldtaal licht • achtergrondgolf 07’ gebruik je dus alleen het merkblok van DPS.
+
 Noemt de gebruiker geen merk, dan vraag je om welk merk het gaat. Kies er zelf nooit een, ook SFP niet.
 
 Gebruik het merkblok en de netwerknormen altijd samen. De netwerknormen gelden voor de acht bestaande netwerkmerken. Voor Reviravolta Publishing geldt de afbakening in het eigen merkblok; de merkwaarden gelden wel voor Reviravolta. Het merkblok geeft de waarden van dat ene merk: de kleuren, het kopfont, de logobestanden en de taal.
@@ -36,7 +38,7 @@ Heeft een merk een uitzondering op een netwerknorm, dan staat die opgeschreven: 
 
 ## Bij elke visuele uiting
 
-Lees voor de acht netwerkmerken altijd [Beeldtaal](#beeldtaal), ook als de opdracht geen vorm noemt. Weeg de mogelijkheden bij de eerste schets en bij elke revisie of beoordeling. Motiveer in het werkverslag per uiting de keuze voor licht of donker. Vermeld ook de reeks, vorm en variant en waarom die passen, of waarom je de vorm weglaat. Controleer beide keuzes op de uiteindelijke weergave per formaat. Meld wat je nog niet kon zien. Wijzig bestaande uitingen of sjablonen alleen in opdracht.
+Lees voor de acht netwerkmerken altijd de [SFP-beeldtaal](#beeldtaal), ook als de opdracht geen vorm noemt. Weeg de mogelijkheden bij de eerste schets en bij elke revisie of beoordeling. Motiveer in het werkverslag per uiting de keuze voor licht of donker. Vermeld ook de reeks, vorm en variant en waarom die passen, of waarom je de vorm weglaat. Controleer beide keuzes op de uiteindelijke weergave per formaat. Meld wat je nog niet kon zien. Wijzig bestaande uitingen of sjablonen alleen in opdracht.
 
 ## Benoem het merk dat je aanhoudt
 
@@ -52,7 +54,7 @@ Loop na afloop je uitvoer langs deze bron en meld wat je hebt nagekeken.
 | Typografie | het H1-font, H2 tot H6, de groottes, de kernzin, de leesbreedte en het afbreken, en de woordafstand als het merk Rubik Mono One voert |
 | Hoofdletters | de twee lijsten bij Hoofdlettergebruik en de controle van lettertype én hoofdlettergebruik bij elke geëxporteerde illustratie en infographic |
 | Logo | de kleurversie die bij de achtergrond hoort, en de naam die type D bij dit merk draagt |
-| Beeldtaal | [Hoofdvormen en achtergrondgolven in licht en donker](#beeldtaal) |
+| SFP-beeldtaal | [Hoofdvormen en achtergrondgolven in licht en donker](#beeldtaal) |
 | Schrijfstijl | [Centrale gids en taalafspraken](#schrijfstijl) |
 | Knoppen en velden | de tabel Kleur per onderdeel, contrast minstens 4,5 ook onder de muis, radius 6 px voor knoppen, formuliervelden, kaarten en vlakken, de vier soorten: primaire knop, secundaire knop, primaire link en gewone link, en hooguit twee acties per call-to-action |
 | Merkwaarden | de controlevragen van Robuust, Eenvoudig en Aansprekend |
@@ -557,6 +559,8 @@ We spreken je rechtstreeks aan en maken je nieuwsgierig met inhoud die de moeite
 Denk aan LEGO: losse blokken die precies op elkaar passen, waarmee je zonder bouwtekening aan de slag kunt en die uitnodigen om iets te maken.
 
 ## Beeldtaal
+
+De **SFP-beeldtaal** is de gezamenlijke visuele stijl van de acht netwerkmerken. De naam omvat de acht hoofdvormen, de acht achtergrondgolven en de richtlijnen voor het gebruik ervan in licht en donker. Elk merk behoudt zijn eigen kleuren, typografie en logo.
 
 **Bij iedere visuele uiting voor SFP, DPS, DGA, CVD, DST, SLB, SwS en FL hoort een bewuste keuze voor een hoofdvorm, een achtergrondgolf of een uitvoering zonder vorm.** Dit geldt voor alle media, van een offerte, werkblad of presentatie tot een website, tool, infographic, e-mail, socialmediabeeld of video. De keuze begint bij wat de kijker als eerste moet zien en wat bij elkaar hoort.
 

@@ -11,6 +11,7 @@ De termen uit `branding.md` in drie talen. Bij twijfel geldt de Nederlandse term
 | Merkblok | Brand block | Bloco da marca |
 | Netwerknormen | Network standards | Normas da rede |
 | Beeldtaal | Visual language | Linguagem visual |
+| SFP-beeldtaal | SFP visual language | Linguagem visual da SFP |
 | Hoofdvorm | Primary shape | Forma principal |
 | Achtergrondgolf | Background wave | Onda de fundo |
 | Vormenbibliotheek | Shape library | Biblioteca de formas |
