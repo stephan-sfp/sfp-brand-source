@@ -1,6 +1,6 @@
 # Branding School for Professionals
 
-Dit document is de bron van waarheid voor de merkidentiteit van de acht bestaande netwerkmerken en Reviravolta Publishing: kleuren, typografie, logo's en de regels die voor het hele netwerk gelden. Reviravolta is de eigen uitgeverij; het goedgekeurde logo staat in het eigen merkblok. Verwijs hiernaar vanuit een AI met dit adres:
+Dit document is de bron van waarheid voor de merkidentiteit van de acht bestaande netwerkmerken en Reviravolta Publishing: kleuren, typografie, logo's, [beeldtaal](#beeldtaal) en de regels die voor het hele netwerk gelden. Reviravolta is de eigen uitgeverij; het goedgekeurde logo staat in het eigen merkblok. Verwijs hiernaar vanuit een AI met dit adres:
 
 `https://raw.githubusercontent.com/stephan-sfp/sfp-brand-source/main/branding.md`
 
@@ -34,6 +34,10 @@ Gebruik het merkblok en de netwerknormen altijd samen. De netwerknormen gelden v
 
 Heeft een merk een uitzondering op een netwerknorm, dan staat die opgeschreven: in de norm zelf of in het merkblok. Een uitzondering die nergens staat, bestaat niet.
 
+## Bij elke visuele uiting
+
+Lees voor de acht netwerkmerken altijd [Beeldtaal](#beeldtaal), ook als de opdracht geen vorm noemt. Weeg de mogelijkheden bij de eerste schets en bij elke revisie of beoordeling. Noteer in het werkverslag per uiting welke reeks, vorm en variant je kiest en waarom, of waarom je de vorm weglaat. Controleer die keuze op de uiteindelijke weergave per formaat. Meld wat je nog niet kon zien. Wijzig bestaande uitingen of sjablonen alleen in opdracht.
+
 ## Benoem het merk dat je aanhoudt
 
 Begin je antwoord met één regel: "Ik houd DST aan, De Schrijftrainers." Zo ziet de gebruiker meteen of de sneltoets is aangekomen en of je niet stilzwijgend een ander merk hebt gepakt.
@@ -48,6 +52,7 @@ Loop na afloop je uitvoer langs deze bron en meld wat je hebt nagekeken.
 | Typografie | het H1-font, H2 tot H6, de groottes, de kernzin, de leesbreedte en het afbreken, en de woordafstand als het merk Rubik Mono One voert |
 | Hoofdletters | de twee lijsten bij Hoofdlettergebruik en de controle van lettertype én hoofdlettergebruik bij elke geëxporteerde illustratie en infographic |
 | Logo | de kleurversie die bij de achtergrond hoort, en de naam die type D bij dit merk draagt |
+| Beeldtaal | [Hoofdvormen, achtergrondgolven en de keuze per uiting](#beeldtaal) |
 | Schrijfstijl | [Centrale gids en taalafspraken](#schrijfstijl) |
 | Knoppen en velden | de tabel Kleur per onderdeel, contrast minstens 4,5 ook onder de muis, radius 6 px voor knoppen, formuliervelden, kaarten en vlakken, de vier soorten: primaire knop, secundaire knop, primaire link en gewone link, en hooguit twee acties per call-to-action |
 | Merkwaarden | de controlevragen van Robuust, Eenvoudig en Aansprekend |
@@ -550,6 +555,27 @@ We spreken je rechtstreeks aan en maken je nieuwsgierig met inhoud die de moeite
 #### In samenhang
 
 Denk aan LEGO: losse blokken die precies op elkaar passen, waarmee je zonder bouwtekening aan de slag kunt en die uitnodigen om iets te maken.
+
+## Beeldtaal
+
+**Bij iedere visuele uiting voor SFP, DPS, DGA, CVD, DST, SLB, SwS en FL hoort een bewuste keuze voor een hoofdvorm, een achtergrondgolf of een uitvoering zonder vorm.** Dit geldt voor alle media, van een offerte, werkblad of presentatie tot een website, tool, infographic, e-mail, socialmediabeeld of video. De keuze begint bij wat de kijker als eerste moet zien en wat bij elkaar hoort.
+
+De **hoofdvormen** maken het merk herkenbaar. Op prominente openingen zoals een hero, voorpagina of titeldia is de boog met de tweede merkkleur het uitgangspunt. De **achtergrondgolven** geven samenhang of richting aan de inhoud. Een ingetogen vlak kan bijvoorbeeld drie vuistregels groeperen zonder om aandacht te vragen. Bij een volle tabel kan een uitvoering **zonder vorm** de cijfers het best leesbaar houden.
+
+De twee reeksen hebben elk hun eigen nummering. De vorm, uitsnede en kleuren volgen de goedgekeurde uitvoering van het betreffende merk in de visuele vormenbibliotheek.
+
+| Nr. | Hoofdvorm | Toepassing | Achtergrondgolf | Toepassing |
+|---|---|---|---|---|
+| 01 | Bovenkant met accent | Prominente opening met kop links en foto rechts | Middenvlak | Verwante regels groeperen op één lichter vlak |
+| 02 | Onderkant B3 | Lage foto met een dunne lijn die na het webadres begint | Zachte overgang | Een nieuw onderdeel rustig inleiden |
+| 03 | Zijvlak B | Nummers of bedragen rechts op dezelfde hoogte als de bijbehorende regels | Dubbele golf | Gelijkwaardige punten bijeenhouden |
+| 04 | Fotostrook met accent | Foto rechtsboven naast de kop, met ruimte voor de inhoud eronder | Drie lagen | Elk van drie punten verbinden met zijn eigen voorbeeld |
+| 05 | Fotovenster B of A | Eén foto naast één gedachte | Langs de cijfers | De nummering links van een reeks volgen |
+| 06 | Overgang B of A | Een hoofdstuk of nieuwe fase openen | Doorlopende golf | De middelste stap benadrukken |
+| 07 | Tweeluik, alleen B | Twee gelijkwaardige foto’s verbinden met een gebogen naad | Twee hoeken | Linksboven openen en rechtsonder afsluiten met een vrij midden |
+| 08 | Vraagvlak B of A | Eén vraag of kernzin uitlichten | Voetgolf | De inhoud boven de vaste voet rustig afsluiten |
+
+Bij Fotovenster, Overgang en Vraagvlak heeft **B met accent** de voorkeur. **A zonder accent** geeft rust als een ander onderdeel al de nadruk krijgt. De ingetogen golven liggen op de achtergrond. Tekst, gezichten, gebaren, cijfers, verwijzingen en logo’s blijven vrij van de snijrand en goed zichtbaar. Bestaande afspraken over sjablonen, bronfoto’s, koppen en voeten blijven gelden.
 
 ## Kleuranatomie
 

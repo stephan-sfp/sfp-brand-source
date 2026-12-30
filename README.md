@@ -6,6 +6,8 @@ De bron is **[`branding.md`](branding.md)**. Eén bestand, met de acht netwerkme
 
 `branding.md` beschrijft wat geldt, niet hoe het zo gekomen is. Overwegingen, afgevallen varianten, de volgorde van besluiten en bouwinstructies horen hier niet.
 
+Bij elke visuele uiting voor de acht netwerkmerken hoort de afweging uit [Beeldtaal](branding.md#beeldtaal). Daar staan de acht hoofdvormen, de acht achtergrondgolven en de keuze per toepassing.
+
 ## Wat staat waar
 
 | Pad | Inhoud |

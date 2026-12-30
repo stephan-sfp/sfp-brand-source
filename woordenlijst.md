@@ -10,6 +10,10 @@ De termen uit `branding.md` in drie talen. Bij twijfel geldt de Nederlandse term
 | Aansprekend | Appealing | Cativante |
 | Merkblok | Brand block | Bloco da marca |
 | Netwerknormen | Network standards | Normas da rede |
+| Beeldtaal | Visual language | Linguagem visual |
+| Hoofdvorm | Primary shape | Forma principal |
+| Achtergrondgolf | Background wave | Onda de fundo |
+| Vormenbibliotheek | Shape library | Biblioteca de formas |
 | Drift | Drift | Desvio |
 | Primair | Primary | Primária |
 | Secundair | Secondary | Secundária |
