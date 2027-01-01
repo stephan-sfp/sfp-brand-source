@@ -878,6 +878,15 @@ Voor nieuwe en bijgewerkte protips van SFP, DPS, DGA, CVD, DST, SLB, SwS en FL g
 - Bij tips van Stephan staat rechts zijn vaste vrijstaande portret, op dezelfde schaal en in dezelfde verhouding als op kaart 75. Boven het hoofd blijft ruimte tot de koplijn. Het portret sluit onderaan precies aan op de bovenrand van de volledig zichtbare voetlijn.
 - Het diagonale toonverloop in de donkere achtergrondkleur loopt door achter de kop en de footer. Onder de voetlijn staan de volledige naam en de toepasselijke rol van de spreker links en het merklogo rechts.
 
+### Vierkante samenvattingen voor alle acht merken
+
+Gebruik voor nieuwe en bijgewerkte vierkante samenvattingen van SFP, DPS, DGA, CVD, DST, SLB, SwS en FL de golvende diagonaal van [DGA-kaart B111, De socratische houding](https://drive.google.com/file/d/17cT7AidaYnzZm1iaErhOEP3BLYry_vWZ/view). De kaart meet 1080 × 1080 px. Elk merk gebruikt zijn eigen taal, typografie, kleuren en officiële logo.
+
+- Laat de twee bestaande achtergrondtinten in één rustige S-bocht op elkaar aansluiten. De bocht vervangt de rechte diagonaal en behoudt beide eindpunten. Het rechtervlak loopt door tot de onderrand, ook achter de auteursvoet. Laat de overgang vrij van lijnen, accenten en extra golven.
+- Gebruik voor het rechtervlak in een SVG met `viewBox="0 0 1080 1080"` het pad `M804 0 C910 439 409 626 453.09 1080 H1080 V0 Z`. Schaal het hele vlak evenredig mee.
+- Houd de titel en de kernpunten links uitgelijnd. Zet de omcirkelde nummers in één kolom en centreer elk nummer verticaal naast het volledige tekstblok. Onder de voetlijn staan de auteursgegevens links en het logo rechts.
+- Behoud bij de overstap de tekst, volgorde, regelval, nummering en auteursvoet van de bestaande kaart. Controleer het contrast op beide vlakken en bekijk de kaart ook als miniatuur.
+
 ### Standaardfooter voor infographics
 
 Besluit Stephan, 6 december 2026: de footer van de DGA LSD-infographic vormt, met de gecorrigeerde uitlijning, de standaard voor infographics van alle acht netwerkmerken. Voor deze toepassing vervangt deze opbouw de eerdere footerindeling hierboven en eventuele afwijkende footerindelingen in oudere infographics. De overige DGA-stijlkenmerken worden hiermee niet netwerkbreed.
